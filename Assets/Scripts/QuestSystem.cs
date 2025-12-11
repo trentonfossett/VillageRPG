@@ -211,8 +211,10 @@ public class QuestSystem : MonoBehaviour
         if (SceneManager.GetActiveScene().name != "level3")
             SceneManager.LoadScene("levelComplete");
         else
+        {
             SceneManager.LoadScene("endScene");
-
+            Destroy(gameObject);
+        }
         //SceneManager.LoadScene("levelComplete"); 
     }
 
